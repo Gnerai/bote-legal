@@ -1,0 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Chivo:wght@400;700&family=Manrope:wght@700;800&display=swap');
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#0b0b0c;font:17px/1.6 Chivo,system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 22px 80px}h1,h2{font-family:Manrope,system-ui,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.15}
+h1{font-size:40px;margin:8px 0 6px}h2{font-size:22px;margin:36px 0 8px}.marca{font:800 15px Manrope,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.sub{color:#6e6e73;margin:0 0 28px}a{color:#0b0b0c}.caja{background:#f3f3f1;border-radius:18px;padding:18px 20px;margin:20px 0}
+ul{padding-left:20px}footer{margin-top:56px;color:#6e6e73;font-size:14px;border-top:1px solid #e7e7e4;padding-top:18px}
+nav a{margin-right:16px;font-weight:700}
